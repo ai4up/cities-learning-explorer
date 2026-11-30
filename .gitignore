@@ -31,3 +31,4 @@ preprocessing/public-transport-accessibility/cities_with_pt_access.csv
 # Raw inputs for the PT accessibility mapping notebook (downloaded locally, do not commit)
 preprocessing/public-transport-accessibility/data/
 preprocessing/public-transport-accessibility/cities_pt_access_infill_map.html
+source-data/

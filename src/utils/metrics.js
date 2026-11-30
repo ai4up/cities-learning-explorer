@@ -3,6 +3,7 @@ export const metricList = [
   { key: "population_growth", label: "Population growth", unit: "%", decimals: 1 },
   { key: "population_density", label: "Population density", unit: "people/km²", decimals: -2 },
   { key: "population_density_growth", label: "Population density growth", unit: "%", decimals: 1 },
+  { key: "built_up_share", label: "Built-up share", unit: "%", decimals: 1 },
   { key: "population_age", label: "Population age index", decimals: 2 },
   { key: "gdp_ppp", label: "GDP PPP", unit: "int'l $/cap", decimals: -2 },
   { key: "gdp_ppp_growth", label: "GDP PPP growth", unit: "%", decimals: 1 },
@@ -12,6 +13,7 @@ export const metricList = [
   { key: "public_transport_accessibility", label: "Public transport accessibility (SDG 11.2.1)", unit: "%", decimals: 1 },
   { key: "female_gender_index", label: "Female gender index", decimals: 2 },
   { key: "hdi", label: "Human development index", decimals: 2 },
+  { key: "informal_settlements_proportion", label: "Informal settlements proportion", unit: "%", decimals: 1 },
   { key: "emissions", label: "GHG emissions", unit: "tCO₂e/cap", decimals: 2 },
 ];
 
