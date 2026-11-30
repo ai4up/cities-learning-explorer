@@ -188,6 +188,9 @@ const InfoPanel = ({ selectedSample, samples, setSelectedSample, setSearchValue 
               The impervious surface share is the share of the urban centre&rsquo;s land area (water excluded) that is sealed, including roads, according to <a href="https://doi.org/10.5194/essd-14-3649-2022" target="_blank" rel="noopener noreferrer">GISA-10m</a> (reference year 2016). The unevenness describes how the sealing is distributed across ~1 km cells within the city: 0 means evenly spread, 1 means the city is split into fully sealed and fully unsealed areas. It is only reported for cities with at least 10 cells.
             </p>
             <p>
+              Public transport accessibility is based on SDG indicator 11.2.1 from <a href="https://doi.org/10.7927/1A5Z-3H71" target="_blank" rel="noopener noreferrer">CIESIN (2023)</a>.
+            </p>
+            <p>
               Percentile ranks indicate the share of cities worldwide that have lower values, showing how each city compares to its global peers for each characteristic.
             </p>
             <p>
